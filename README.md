@@ -1,0 +1,1 @@
+<img src="./depth.svg" width="100%" alt="Deha Çelik. From the outside, a small house. Far below it: I take things apart to see why they work. Then I draw the whole system. I build the machine that makes the parts. Still building.">
